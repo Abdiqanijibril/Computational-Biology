@@ -1,0 +1,13 @@
+[project]
+name = "codonscope"
+version = "0.1.0"
+description = "Monte Carlo codon optimisation and host compatibility"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib", "pillow", "tabulate"]
+[project.optional-dependencies]
+test = ["pytest", "biopython"]
+notebook = ["jupyter", "scikit-learn", "biopython"]
+[project.scripts]
+codonscope = "codonscope.cli:main"
+[tool.setuptools]
+packages = ["codonscope"]
